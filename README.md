@@ -16,7 +16,7 @@ I research Southeast Asian political economy, trade, and climate and energy fina
 
 A few things I've been working on:
 - Tracking whether announced renewable-energy projects in Southeast Asia actually get built ([`paper-to-power`](https://github.com/FaizKrisnadi/paper-to-power)), and tracing ownership of Chinese-financed Indonesian power plants across AidData, GEM, and GLEIF ([`discovery-engine`](https://github.com/FaizKrisnadi/discovery-engine)).
-- Matching 3.2M GLEIF corporate entities into an ownership network ([`gleif-matching-network`](https://github.com/FaizKrisnadi/sustainability-gleif-matching-network)) and mapping 26 years of historical floods across Indonesia ([`flood-explorer`](https://github.com/FaizKrisnadi/flood-explorer)).
+- Matching 3.2M GLEIF corporate entities into an ownership network ([`sustainability-gleif-matching-network`](https://github.com/FaizKrisnadi/sustainability-gleif-matching-network)) and mapping 26 years of historical floods across Indonesia ([`flood-explorer`](https://github.com/FaizKrisnadi/flood-explorer)).
 - Replication packages and experiments: my NUS master's in international affairs thesis ([`master-thesis`](https://github.com/FaizKrisnadi/master-thesis)), fine-tuning transformers on those thesis labels ([`nlp-thesis`](https://github.com/FaizKrisnadi/nlp-thesis)), trade dispute forum shopping ([`trade-dispute-viid-dataset`](https://github.com/FaizKrisnadi/trade-dispute-viid-dataset)), and AI behaviour notes ([`behavioural-ai-research`](https://github.com/FaizKrisnadi/behavioural-ai-research), [`galaxy-of-ai`](https://github.com/FaizKrisnadi/galaxy-of-ai)).
 
 ### Tools
