@@ -1,0 +1,30 @@
+name: Verify Assets
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check generator syntax
+        run: python3 -m py_compile scripts/generate_banners.py
+      - name: Validate SVG XML and generator parity
+        run: |
+          python3 -c '
+          import pathlib, xml.etree.ElementTree as ET
+          for svg in sorted(pathlib.Path("assets").glob("*.svg")):
+              root = ET.fromstring(svg.read_text(encoding="utf-8"))
+              assert root.tag.endswith("svg"), f"Unexpected root tag in {svg}: {root.tag}"
+              print(f"Valid SVG XML: {svg}")
+          '
+          python3 scripts/generate_banners.py --check
